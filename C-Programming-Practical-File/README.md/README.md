@@ -17,4 +17,4 @@ Welcome to my C Programming practical repository! This repository contains a com
 ## 🚀 How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+   git clone https://ajayprakash81425867-cloud/C-Programming-Practical-File.git
