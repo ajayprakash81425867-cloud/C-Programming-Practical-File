@@ -2,6 +2,11 @@
 
 Welcome to my C Programming practical repository! This repository contains a comprehensive collection of C programs covering fundamental to advanced concepts, completed as part of my **B.Tech (CSE-AI)** coursework.
 
+
+## 📌 About This Repository
+The goal of this repository is to document my journey learning C programming. It covers fundamental concepts from basic input/output to advanced topics like pointers, structures, and dynamic memory allocation.
+
+
 ## 📂 Repository Structure
 
 *   **`01_Basics`** - Average calculation, Type Conversion, Operator Precedence.
